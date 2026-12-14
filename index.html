@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Shivani Prabala</title>
+    <meta name="author" content="Shivani Prabala">
+    <meta name="description" content="Shivani Prabala — Ph.D. candidate in Applied and Interdisciplinary Mathematics and Scientific Computing at the University of Michigan, working on fluid mechanics, heat transfer, optimization, and scientific computing.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Shivani Prabala">
+    <meta property="og:description" content="Ph.D. candidate in Applied and Interdisciplinary Mathematics and Scientific Computing at the University of Michigan, working on fluid mechanics, heat transfer, optimization, and scientific computing.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <nav class="nav" id="top" aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#outreach">Outreach</a>
+      <a href="#talks">Talks</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <header class="top">
+      <div class="hero">
+        <img class="field" src="images/flow-heat.png" alt="">
+        <img class="lines" src="images/flow-lines.svg" alt="">
+        <a class="portrait" href="images/profile.jpg"><img src="images/profile-square.jpg" alt="Shivani Prabala" width="1000" height="1000"></a>
+        <div class="who">
+          <h1>Shivani Prabala</h1>
+          <p><span>Applied and Interdisciplinary Mathematics</span> <span>and Scientific Computing</span><br><span>Department of Mathematics,</span> <span>University of Michigan</span></p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <p class="lead">
+          I am a Ph.D. candidate in Applied and Interdisciplinary Mathematics and Scientific Computing at the University of Michigan, advised by Professor Silas Alben.
+          I am currently on the job market, looking for postdoctoral positions beginning in Fall 2027.
+          My research lies at the intersection of fluid mechanics, heat transfer, optimization, and scientific computing, with the goal of answering a fundamental question:
+          <em class="question">What are the most efficient fluid flows and wall shapes for transporting heat?</em>
+        </p>
+        <p>
+          By developing mathematical models and optimization algorithms to identify flow configurations that maximize convective heat transfer, my work seeks to establish design principles for energy-efficient cooling technologies used in applications ranging from data centers and electronic devices to industrial heat exchangers and energy systems.
+          My recent research has focused on optimizing two-dimensional fluid flow in straight channels and, more recently, on optimizing flows and wall shapes together.
+          Beyond my core research, I am increasingly interested in applying optimization to climate-related challenges, particularly those involving energy efficiency and sustainability.
+        </p>
+      </section>
+
+      <div class="sections">
+        <section id="news">
+          <h2>News</h2>
+          <ul class="rows news">
+            <li><strong>Upcoming talk</strong><span>"Designing Fluid Flows and Channel Geometries for Efficient Thermal Transport" <span class="note">Scientific Computing Seminar, University of Michigan, January 20, 2027 at 12 pm, 3520 Green Ct</span></span></li>
+            <li><strong>Teaching</strong><span>In Winter 2027, I will be a graduate student mentor (GSM), helping train and mentor the department's graduate student instructors.</span></li>
+          </ul>
+        </section>
+
+        <section class="wide" id="research">
+          <h2>Research</h2>
+
+          <article class="item" id="wall-shape-and-flow">
+            <div class="media"><video src="movies/wall-shape-and-flow.mp4" poster="movies/wall-shape-and-flow.jpg" width="1560" height="1110" muted loop playsinline controls preload="none" aria-label="Movie of white particles moving through six optimized channels with winding walls, colored by temperature, at Péclet numbers 10 to the 4, 10 to the 5, and 10 to the 6"></video></div>
+            <div>
+              <h3>Simultaneous optimization of fluid flows and wall shapes for heat transfer enhancement in channels</h3>
+              <p>
+                We optimize steady, two-dimensional fluid flows together with the shapes of the channel walls to enhance convective heat transfer at a fixed input power, <em>Pe</em><sup>2</sup>, where <em>Pe</em> is the Péclet number.
+                At low <em>Pe</em> the optimal channels are straight or sloping, and at higher <em>Pe</em> they wind up and down with decreasing wavelength.
+                Over <em>Pe</em> = 10<sup>2</sup> to 10<sup>6</sup>, the heat carried out of the channel by the flow, <em>Nu</em><sub>v</sub>, grows nearly as <em>Pe</em><sup>1/2</sup>.
+                Our results suggest flow and wall designs for cooling channels efficiently at a given pumping power.
+              </p>
+              <details>
+                <summary>About this movie</summary>
+                <p>
+                  White particles, with tails showing their recent paths, moving through the optimal channels at <em>Pe</em> = 10<sup>4</sup>, 10<sup>5</sup>, and 10<sup>6</sup>.
+                  Color shows the temperature <em>T</em>, from 0 in the cold fluid at the inlet to 1 at the hot walls.
+                  The walls have maximum amplitude <em>A</em><sub>max</sub> = 0.1 in the top row and 0.6 in the bottom row, and each row has its own vertical scale.
+                  Each panel runs on its own clock.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="item" id="sea-ice">
+            <div class="media"><video src="movies/eps-three-cases.mp4" poster="movies/eps-three-cases.jpg" width="1560" height="1110" muted loop playsinline controls preload="none" aria-label="Movie of a pulse of nutrients carried upward through three model brine channels, around algal cells with small, medium, and large EPS sheaths. The larger the sheaths, the later and weaker the pulse is at the cells."></video></div>
+            <div>
+              <h3>Optimal EPS production and algal cell orientation for nutrient availability in Arctic sea ice</h3>
+              <p class="note">Ongoing project.</p>
+              <p>
+                In collaboration with Professor Kenneth Golden and Professor Jody Reimer at the University of Utah, I am developing a coupled model of fluid flow, nutrient transport, and extracellular polymeric substance (EPS) production in Arctic sea ice.
+                Sea-ice algae surround themselves with EPS, a gel that may have competing effects on their nutrient supply: with too little, nutrients can wash past the cells, while too much slows the transport of nutrients to them.
+                We ask which EPS sizes and cell orientations relative to the flow maximize nutrient availability, and pose this as an optimization problem constrained by the equations for flow and nutrient transport in a brine channel.
+                The work has broader connections to two-phase flows and transport phenomena in soft materials.
+              </p>
+              <details>
+                <summary>About this movie</summary>
+                <p>
+                  A pulse of nutrients enters at the bottom of the brine channel, is carried upward by the flow, and spreads out around three algal cells (green) in EPS sheaths (dashed outlines).
+                  The sheaths get larger from Case 1 to Case 3, so less of the pulse reaches the cells, and it arrives later.
+                  Color shows the nutrient concentration <em>N</em>, from 0 (light) to 1 (dark blue), and the moving dashes follow the flow.
+                </p>
+              </details>
+            </div>
+          </article>
+
+          <article class="item" id="wavy-optimal-flows">
+            <div class="media"><video src="movies/wavy-optimal-flows.mp4" poster="movies/wavy-optimal-flows.jpg" width="1560" height="1110" muted loop playsinline controls preload="none" aria-label="Movie of white particles moving through the wavy optimal flows, colored by temperature, at six Péclet numbers, from 2 to the 12 to 2 to the 17"></video></div>
+            <div>
+              <h3>Wavy optimal flows for heat transfer in straight channels</h3>
+              <p class="links"><a href="https://journals.aps.org/prfluids/abstract/10.1103/c6f4-55tl">Link to paper</a><a href="images/research-wavy-flows.png">Poster</a></p>
+              <p>
+                Which flow patterns are most effective at cooling hot boundaries? We address this question by optimizing incompressible two-dimensional fluid flows in a straight channel to maximize heat transfer under a fixed input power budget.
+                Using an adjoint-based gradient framework combined with the Broyden–Fletcher–Goldfarb–Shanno (BFGS) optimization algorithm, we find that optimal flows remain predominantly unidirectional up to a critical Péclet number <em>Pe</em> ~ 2<sup>12</sup>.
+                Beyond this threshold, our improved numerical scheme uncovers a new class of wavy optimal flows.
+                These flows are characterized by finger-like structures extending from the channel walls, which reorganize transport pathways and enhance thermal exchange.
+              </p>
+              <details>
+                <summary>About this movie</summary>
+                <p>
+                  White particles, with tails showing their recent paths, moving along the streamlines of the optimal flows at <em>Pe</em> = 2<sup>12</sup> to 2<sup>17</sup>.
+                  Color shows the temperature <em>T</em>, from 0 in the cold fluid at the inlet to 1 at the hot walls.
+                  Each panel runs on its own clock.
+                </p>
+              </details>
+            </div>
+          </article>
+        </section>
+
+        <section id="publications">
+          <h2>Publications</h2>
+          <div>
+            <article class="paper">
+              <h3><a href="https://journals.aps.org/prfluids/abstract/10.1103/c6f4-55tl">Wavy optimal flows for heat transfer in channels</a></h3>
+              <p><strong>S. Prabala</strong>, S. Alben</p>
+              <p><em>Physical Review Fluids</em>, 11(2), 024502, 2026</p>
+              <p class="links"><a href="https://doi.org/10.1103/c6f4-55tl">DOI</a><a href="#wavy-optimal-flows">Summary</a></p>
+            </article>
+            <article class="paper">
+              <h3><a href="https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.9.124503">Enhancing heat transfer in a channel with unsteady flow perturbations</a></h3>
+              <p>S. Alben, <strong>S. Prabala</strong>, M. Godek</p>
+              <p><em>Physical Review Fluids</em>, 9(12), 124503, 2024</p>
+              <p class="links"><a href="https://doi.org/10.1103/PhysRevFluids.9.124503">DOI</a></p>
+            </article>
+          </div>
+        </section>
+
+        <section>
+          <h2>Research Reports &amp; Theses</h2>
+          <div>
+            <article class="paper">
+              <h3><a href="https://drive.google.com/file/d/19k2FEFjTmPRsp4RfrKEjuaaEw54Sx-Yk/view">Mathematics of Sea Ice and Polar Ecosystems</a></h3>
+              <p>D. Beckelhymer, L. Costa, <strong>S. Prabala</strong>, et al.</p>
+              <p><em>Proceedings of the SLMath Summer School on Mathematics of Sea Ice and Polar Ecosystems</em>, 2025</p>
+            </article>
+            <article class="paper">
+              <h3><a href="https://drive.google.com/file/d/10GVou_EhIW0w9LfYyWf3b42GBHXBEKan/view?usp=sharing">Optimizing Channel Shapes and Flows for Heat Transfer</a></h3>
+              <p><strong>S. Prabala</strong></p>
+              <p><em>Master's thesis</em>, University of Michigan, 2023</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="teaching">
+          <h2>Teaching</h2>
+          <div>
+            <div class="prose">
+              <p>
+                As an instructor, I believe in fostering a growth mindset and the idea that mathematical ability is not fixed, but something that can be developed over time through effort, persistence, and support.
+                I encourage students to see challenges as opportunities for learning rather than barriers, and to recognize that struggle is a natural and valuable part of the learning process.
+                My goal is to create a classroom environment where students feel supported in building confidence, strengthening their skills, and growing their proficiency in mathematics.
+              </p>
+              <details>
+                <summary>Inquiry-based learning and office hours</summary>
+                <p>
+                  The Michigan mathematics department follows an <a href="https://sites.lsa.umich.edu/ibl/">inquiry-based learning</a> framework that emphasizes discovery, analysis, investigation, and collaborative group work.
+                  In other words, rather than the traditional lecture-and-note-taking format, a significant portion of class time is devoted to working through problems in groups, giving students hands-on experience actively engaging with mathematical ideas.
+                </p>
+                <p>
+                  While this structure can take some adjustment, I have found that the most successful students are those who fully engage in problem-solving and are willing to move past the fear of making mistakes.
+                  To me, a successful student is curious, participates actively, and comes to class with a genuine desire to learn.
+                  I have also noticed that students who take advantage of office hours tend to perform particularly well in the course, as they are able to clarify misunderstandings, strengthen their thinking, and deepen their understanding of the material.
+                  Even if you don't have a specific question, you are still welcome to come to office hours.
+                  I enjoy engaging with students and hearing what they are thinking about, working on, or interested in.
+                </p>
+                <p>
+                  <strong>Note:</strong> If you are not my student but enrolled in a class that I am teaching, you are welcome to come to my office hours and ask questions, but I will kindly ask that you allow me to prioritize my students' questions first.
+                </p>
+              </details>
+            </div>
+
+            <h3>Courses at the University of Michigan</h3>
+            <ul class="rows tight courses">
+              <li><span>Math 105 (Pre-Calculus)</span><span class="when">Fall 2022</span></li>
+              <li><span>Math 115 (Calculus I)</span><span class="when">Fall 2021, Fall 2023, Winter 2025</span></li>
+              <li><span>Math 116 (Calculus II)</span><span class="when">Winter 2022, Fall 2025</span></li>
+            </ul>
+
+            <h3>Course notes</h3>
+            <p>
+              In any semester that I am teaching, Canvas will have all the most up-to-date materials for class.
+              This section is for the purpose of sharing material with other instructors or students not in my class.
+              If you are an instructor and would like the LaTeX source code for any of my worksheets, just shoot me an email!
+            </p>
+            <div class="two">
+              <div>
+                <h4>Math 105</h4>
+                <ul class="rows tight">
+                  <li><a href="https://drive.google.com/file/d/1DhjHfIZEmY-j7N3sdjL_Vqcsh2jTS3TD/view?usp=drive_link">Section 5.2</a><span>Logarithms and Exponential Models</span></li>
+                  <li><a href="https://drive.google.com/file/d/1BkFrGMRqH9wbUhgNkkf4_MdjUw_etIo1/view">Section 6.1</a><span>Transformations</span></li>
+                  <li><a href="https://drive.google.com/file/d/19k9v8sc5ezykUWA2yQq6SDeyhu7vdgCF/view?usp=sharing">Section 6.2</a><span>More transformations</span></li>
+                  <li><a href="https://drive.google.com/file/d/1H5qSfvK-oMV37aZTyu3jCs4VndciIRVH/view?usp=sharing">Section 6.3</a><span>Even more transformations</span></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Math 115</h4>
+                <ul class="rows tight">
+                  <li><a href="https://drive.google.com/file/d/19OkFGhnkO_ldISW3gPUo-XL1sgixtvi7/view?usp=sharing">Section 1.1</a><span>Functions and Change</span></li>
+                  <li><a href="https://drive.google.com/file/d/1SY_WlHxTKA9tE1sw_tRXo9hgXr2s4ZHn/view?usp=sharing">Section 1.2</a><span>Exponential Functions</span></li>
+                </ul>
+              </div>
+            </div>
+
+            <h3>Additional resources</h3>
+            <ul>
+              <li><a href="https://sites.lsa.umich.edu/math-learning-center/">Math Learning Center</a> (free tutoring)</li>
+              <li><a href="https://sites.google.com/umich.edu/mathtutorlist/home">Math tutors list</a> (paid tutoring)</li>
+            </ul>
+          </div>
+        </section>
+
+        <section id="outreach">
+          <h2>Outreach</h2>
+          <ul class="rows positions">
+            <li><span class="when">Aug 2026 - Dec 2026</span><span><strong>Graduate student advisor</strong>, <a href="https://lsa.umich.edu/math/undergraduates/research-and-career-opportunities/research/LoGM.html">Lab of Geometry at Michigan LoG(M)</a></span></li>
+            <li><span class="when">Aug 2024 - Dec 2025</span><span><strong>Co-organizer</strong>, <a href="https://sites.google.com/umich.edu/awm/gallery">Association for Women in Mathematics (AWM) University of Michigan student chapter</a></span></li>
+            <li><span class="when">Jan 2024 - Dec 2024</span><span><strong>Co-organizer</strong>, Applied and Interdisciplinary Mathematics Graduate Student Seminar</span></li>
+            <li><span class="when">Winter 2024, Fall 2025</span><span><strong>Mentor</strong>, Mathematics Directed Reading Program at the University of Michigan</span></li>
+          </ul>
+        </section>
+
+        <section id="service">
+          <h2>Professional Service</h2>
+          <div class="prose">
+            <p><strong>Co-organizer</strong>, minisymposium "Mathematical and computational methods for polar systems," <a href="https://www.siam.org/conferences-events/siam-conferences/mpe26/">SIAM Conference on Mathematics of Planet Earth (MPE26)</a>, 2026</p>
+            <p><strong>Referee</strong>, <em>Journal of Fluid Mechanics</em> <span class="note">1 manuscript reviewed</span></p>
+          </div>
+        </section>
+
+        <section id="talks">
+          <h2>Talks</h2>
+          <ul class="rows">
+            <li><span class="when">2026</span><span><a href="https://www.math.utah.edu/applied-math/seminar/">University of Utah Applied Mathematics Seminar</a> <span class="invited">Invited talk</span></span></li>
+            <li><span class="when">2026</span><span><a href="https://dfd-meeting.aps.org/">APS DFD Annual Meeting</a> <span class="note">Supported by the MICDE Fellowship</span></span></li>
+            <li><span class="when">2026</span><span><a href="https://www.siam.org/conferences-events/siam-conferences/mpe26/">SIAM Conference on Mathematics of Planet Earth (MPE26)</a> <span class="invited">Invited talk</span> <span class="note">Supported by the Rackham Travel Grant</span></span></li>
+            <li><span class="when">2026</span><span>University of California, Santa Cruz GAFD Seminar <span class="invited">Invited talk</span></span></li>
+            <li><span class="when">2026</span><span><a href="https://micde.umich.edu/news-events/annual-symposia/2026-predictive-science-symposium/">MICDE Predictive Science Symposium</a></span></li>
+            <li><span class="when">2026</span><span><a href="https://jointmathematicsmeetings.org/jmm">Joint Mathematics Meetings (JMM)</a> <span class="note">Supported by the <a href="https://www.mathprograms.org/db/programs/1787">AWM-JMM26POSTER</a> Travel Award</span></span></li>
+            <li><span class="when">2025</span><span><a href="https://sites.google.com/view/glsiam2025/home">SIAM Great Lakes Conference at Illinois Tech</a> <span class="note">Supported by the GLSIAM 2025 Travel Award (funded by NSF grant DMS-2534607)</span></span></li>
+            <li><span class="when">2025</span><span><a href="https://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=85306">The Third Joint SIAM/CAIMS Annual Meetings (AN25)</a> <span class="note">Supported by the Rackham Travel Grant</span></span></li>
+            <li><span class="when">2025</span><span><a href="https://siam-northwestern.github.io/pages/conference.html">Chicago Area SIAM Student Conference</a></span></li>
+            <li><span class="when">2023</span><span>Marjorie Lee Browne Mini-Symposium</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Research &amp; Training Programs</h2>
+          <ul class="rows">
+            <li><span class="when">2025</span><span><a href="https://www.slmath.org/summer-schools/1101">Mathematics of Sea Ice and Polar Ecosystems (Fairbanks, Alaska)</a> <span class="note">Mini-project title: "Modeling ice algal blooms and nutrient transport via fluid flow"</span></span></li>
+            <li><span class="when">2025</span><span><a href="https://www.erdosinstitute.org/">The Erdős Institute, Summer Data Science Bootcamp 2025</a> <span class="note">Project title: "Prediction of likelihood of food product recall by the FDA"</span></span></li>
+            <li><span class="when">2021</span><span>Michigan Research Experience for Graduates (MREG) <span class="note">Project title: "Gerrymandering in school districts"</span></span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Awards &amp; Honors</h2>
+          <ul class="rows tight">
+            <li><span class="when">2026</span><span>MICDE Fellowship</span></li>
+            <li><span class="when">2026</span><span>Maxwell Reade Award</span></li>
+            <li><span class="when">2026</span><span>Honored Instructor Award</span></li>
+            <li><span class="when">2026</span><span>Outstanding Graduate Student Research Poster Award</span></li>
+            <li><span class="when">2023</span><span>Rackham Merit Fellowship</span></li>
+            <li><span class="when">2017 - 2019</span><span>UC Berkeley Undergraduate Scholarship</span></li>
+            <li><span class="when">2015</span><span>Cal Alumni Leadership Award</span></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <ul class="rows spans">
+            <li><span class="when">2023 - Present</span><span><strong>Ph.D.</strong> <a href="https://lsa.umich.edu/math/graduates/GraduateStudentHandbook/doctoral-programs/applied-and-interdisciplinary-mathematics--aim-.html">Applied and Interdisciplinary Mathematics</a> and <a href="https://micde.umich.edu/academic-programs/phd-in-scientific-computing/">Scientific Computing</a> <span class="note">University of Michigan</span></span></li>
+            <li><span class="when">2021 - 2023</span><span><strong>M.S.</strong> <a href="https://lsa.umich.edu/math/graduates/GraduateStudentHandbook/master-s-programs/applied-mathematics-master-s-program.html">Applied and Interdisciplinary Mathematics</a> <span class="note">University of Michigan</span></span></li>
+            <li><span class="when">2015 - 2019</span><span><strong>B.A.</strong> <a href="https://math.berkeley.edu/">Applied Mathematics</a> <span class="note">University of California, Berkeley</span></span></li>
+          </ul>
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <div>
+            <p>sprabala at umich dot edu</p>
+            <p>5844 East Hall, 530 Church St, Ann Arbor, MI 48109</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Mental Health Resources</h2>
+          <div>
+            <p>If you or someone you know is in need of support, services are available.</p>
+            <ul class="resources">
+              <li>
+                <strong>University of Michigan:</strong>
+                <a href="https://caps.umich.edu/">Counseling and Psychological Services (CAPS)</a>, (734) 764-8312;
+                <a href="https://uhs.umich.edu/mentalhealthsvcs">University Health Service (UHS)</a>, (734) 764-8320;
+                <a href="https://uhs.umich.edu/aodresources">alcohol or drug concerns</a>;
+                <a href="https://caps.umich.edu/article/um-mental-health-resources">all campus services</a>
+              </li>
+              <li>
+                <strong>Elsewhere:</strong>
+                <a href="https://www.nimh.nih.gov/health/topics/suicide-prevention">Suicide prevention hotlines</a>;
+                <a href="https://www.nami.org/">National Alliance on Mental Illness</a>;
+                <a href="https://uhs.berkeley.edu/counseling/lets-talk">Let's Talk (UC Berkeley)</a>;
+                <a href="https://www.self.com/story/find-affordable-therapist-guide">how to find a therapist</a>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="bottom">
+      <p class="credit">Design adapted from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron's website</a>.</p>
+    </footer>
+
+    <script>
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var watch = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            var movie = entry.target;
+            if (entry.isIntersecting) {
+              if (!movie.held) { movie.seen = true; movie.play().catch(function() {}); }
+            } else if (movie.seen) {
+              movie.held = movie.paused;
+              movie.pause();
+            }
+          });
+        }, { threshold: 0.2 });
+        document.querySelectorAll('video').forEach(function(movie) { watch.observe(movie); });
+      }
+    </script>
+  </body>
+</html>
