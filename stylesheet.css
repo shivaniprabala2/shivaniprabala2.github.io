@@ -131,7 +131,7 @@ h3 { font-size: 15px; font-weight: 700; line-height: 1.3; }
 .rows > li + li { margin-top: 9px; }
 .rows.tight > li + li { margin-top: 4px; }
 .rows .when { color: var(--muted); font-variant-numeric: tabular-nums; }
-.rows.courses > li { grid-template-columns: 180px minmax(0, 1fr); }
+.rows.courses > li { grid-template-columns: 260px minmax(0, 1fr); }
 .rows.news > li { grid-template-columns: 120px minmax(0, 1fr); }
 .rows.news strong { color: var(--head); }
 .rows.spans > li { grid-template-columns: 100px minmax(0, 1fr); }
