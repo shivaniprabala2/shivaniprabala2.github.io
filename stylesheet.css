@@ -179,6 +179,8 @@ summary:hover { color: var(--hot); }
 summary:focus-visible { outline: 2px solid var(--hot); outline-offset: 3px; border-radius: 2px; }
 details p { margin-top: 8px; }
 .item details p { color: var(--muted); font-size: 13px; line-height: 1.5; }
+details details { margin: 6px 0 0 .86em; }
+details video { display: block; width: 100%; height: auto; margin-top: 8px; }
 
 #teaching h3 { margin: 22px 0 7px; color: var(--head); }
 h4 { margin: 10px 0 4px; font: 700 14px var(--sans); }

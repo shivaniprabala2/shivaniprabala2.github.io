@@ -72,9 +72,11 @@
             <div class="media"><video src="movies/wall-shape-and-flow.mp4" poster="movies/wall-shape-and-flow.jpg" width="1560" height="1110" muted loop playsinline controls preload="none" aria-label="Movie of white particles moving through six optimized channels with winding walls, colored by temperature, at Péclet numbers 10 to the 4, 10 to the 5, and 10 to the 6"></video></div>
             <div>
               <h3>Simultaneous optimization of fluid flows and wall shapes for heat transfer enhancement in channels</h3>
+              <p class="links"><a href="https://arxiv.org/abs/2612.42347">Link to preprint</a></p>
               <p>
                 We optimize steady, two-dimensional fluid flows together with the shapes of the channel walls to enhance convective heat transfer at a fixed input power, <em>Pe</em><sup>2</sup>, where <em>Pe</em> is the Péclet number.
-                At low <em>Pe</em> the optimal channels are straight or sloping, and at higher <em>Pe</em> they wind up and down with decreasing wavelength.
+                We use two constructions for the walls: sinusoidal walls bounded by a maximum amplitude, <em>A</em><sub>max</sub> (Construction 1), and B-spline walls confined to the bounding box of an optimum of Construction 1 (Construction 2).
+                At low <em>Pe</em> the optimal channels are straight or sloping, at higher <em>Pe</em> they wind up and down with decreasing wavelength, and at the highest <em>Pe</em> eddies form inside them.
                 Over <em>Pe</em> = 10<sup>2</sup> to 10<sup>6</sup>, the heat carried out of the channel by the flow, <em>Nu</em><sub>v</sub>, grows nearly as <em>Pe</em><sup>1/2</sup>.
                 Our results suggest flow and wall designs for cooling channels efficiently at a given pumping power.
               </p>
@@ -86,6 +88,25 @@
                   The walls have maximum amplitude <em>A</em><sub>max</sub> = 0.1 in the top row and 0.6 in the bottom row, and each row has its own vertical scale.
                   Each panel runs on its own clock.
                 </p>
+              </details>
+              <details>
+                <summary>Additional movies</summary>
+                <details>
+                  <summary>Movie 1: Construction 1, temperature</summary>
+                  <video src="movies/wall-shape-and-flow-movie-1.mp4" poster="movies/wall-shape-and-flow-movie-1.jpg" width="1920" height="900" muted loop playsinline controls preload="none" aria-label="Movie 1 of the paper: white particles moving through the ten optimal channels of Construction 1, colored by temperature, at Péclet numbers from 10 to the 2 to 10 to the 6"></video>
+                </details>
+                <details>
+                  <summary>Movie 2: Construction 1, stream function</summary>
+                  <video src="movies/wall-shape-and-flow-movie-2.mp4" poster="movies/wall-shape-and-flow-movie-2.jpg" width="1920" height="900" muted loop playsinline controls preload="none" aria-label="Movie 2 of the paper: white particles moving through the ten optimal channels of Construction 1, colored by the stream function, at Péclet numbers from 10 to the 2 to 10 to the 6"></video>
+                </details>
+                <details>
+                  <summary>Movie 3: Construction 2, temperature</summary>
+                  <video src="movies/wall-shape-and-flow-movie-3.mp4" poster="movies/wall-shape-and-flow-movie-3.jpg" width="1920" height="900" muted loop playsinline controls preload="none" aria-label="Movie 3 of the paper: white particles moving through the ten optimal channels of Construction 2, each in its bounding box, colored by temperature, at Péclet numbers from 10 to the 2 to 10 to the 6"></video>
+                </details>
+                <details>
+                  <summary>Movie 4: Construction 2, stream function</summary>
+                  <video src="movies/wall-shape-and-flow-movie-4.mp4" poster="movies/wall-shape-and-flow-movie-4.jpg" width="1920" height="900" muted loop playsinline controls preload="none" aria-label="Movie 4 of the paper: white particles moving through the ten optimal channels of Construction 2, each in its bounding box, colored by the stream function, at Péclet numbers from 10 to the 2 to 10 to the 6"></video>
+                </details>
               </details>
             </div>
           </article>
@@ -340,7 +361,8 @@
     </footer>
 
     <script>
-      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!calm) {
         var watch = new IntersectionObserver(function(entries) {
           entries.forEach(function(entry) {
             var movie = entry.target;
@@ -352,8 +374,15 @@
             }
           });
         }, { threshold: 0.2 });
-        document.querySelectorAll('video').forEach(function(movie) { watch.observe(movie); });
+        document.querySelectorAll('.media video').forEach(function(movie) { watch.observe(movie); });
       }
+      document.querySelectorAll('details').forEach(function(fold) {
+        fold.addEventListener('toggle', function() {
+          var own = fold.querySelector(':scope > video');
+          if (!fold.open) fold.querySelectorAll('video').forEach(function(movie) { movie.pause(); });
+          else if (own && !calm) own.play().catch(function() {});
+        });
+      });
     </script>
   </body>
 </html>
